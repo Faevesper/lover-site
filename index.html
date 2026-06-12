@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>you found me</title>
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: black;
+  color: #d1d1d1;
+  font-family: "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.glitch {
+  font-size: 28px;
+  animation: flicker 2s infinite;
+  text-align: center;
+}
+
+@keyframes flicker {
+  0% { opacity: 1; }
+  10% { opacity: 0.2; }
+  20% { opacity: 1; }
+  30% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+.hidden { display: none; }
+
+button {
+  margin-top: 20px;
+  background: none;
+  border: 1px solid white;
+  color: white;
+  padding: 10px;
+  cursor: pointer;
+}
+button:hover {
+  background: white;
+  color: black;
+}
+</style>
+</head>
+
+<body>
+
+<div id="start" class="glitch">
+you found me.
+<br><br>
+<button onclick="enter()">enter</button>
+</div>
+
+<div id="main" class="hidden">
+<h1>hi you.</h1>
+
+<p>
+i made this because texting isn’t enough anymore.<br><br>
+i miss you in ways i can’t explain properly.<br><br>
+you feel like home even when you’re far.
+</p>
+
+<p>
+• i think about you randomly<br>
+• i replay our moments<br>
+• i’m always waiting for you a little
+</p>
+
+<p>you’re my person.</p>
+
+<button onclick="reveal()">click for something real</button>
+
+<div id="secret" class="hidden">
+<p>i don’t care how far you are. i still choose you.</p>
+</div>
+</div>
+
+<script>
+function enter(){
+document.getElementById("start").style.display="none";
+document.getElementById("main").style.display="block";
+}
+function reveal(){
+document.getElementById("secret").style.display="block";
+}
+</script>
+
+</body>
+</html>
